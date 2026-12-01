@@ -84,7 +84,7 @@ on:
         type: choice
         options:
           - -ophub
-          - -yourname
+          - -GeeLas
 
 env:
   TZ: Etc/UTC
